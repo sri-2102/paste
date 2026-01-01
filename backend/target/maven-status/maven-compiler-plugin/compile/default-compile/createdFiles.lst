@@ -1,0 +1,10 @@
+com\pastebin\dto\HealthResponse.class
+com\pastebin\PastebinApplication.class
+com\pastebin\dto\ErrorResponse.class
+com\pastebin\entity\Paste.class
+com\pastebin\service\PasteService.class
+com\pastebin\repository\PasteRepository.class
+com\pastebin\controller\PasteController.class
+com\pastebin\dto\CreatePasteRequest.class
+com\pastebin\dto\CreatePasteResponse.class
+com\pastebin\dto\PasteResponse.class

@@ -1,0 +1,4 @@
+-------------------------------------------------------------------------------
+Test set: com.pastebin.PastebinApplicationTests
+-------------------------------------------------------------------------------
+Tests run: 11, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 44.82 s -- in com.pastebin.PastebinApplicationTests
